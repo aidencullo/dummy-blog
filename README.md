@@ -1,2 +1,3 @@
-# dummy-blog
-Dummy blog - placeholder posts, not linked anywhere
+# Dummy Blog
+
+A bare-bones dummy blog. Placeholder posts only, not linked from anywhere.
